@@ -1,0 +1,267 @@
+@import url("https://fonts.googleapis.com/css2?family=Jersey+10&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #305c91;
+  width: 100%;
+  font-family: "Jersey 10", cursive;
+  color: #fff;
+  line-height: 1.4;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Jersey 10", cursive;
+  font-weight: 600;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.col-6 {
+  flex: 0 0 calc(50% - 15px);
+  min-width: 300px;
+}
+
+.mt-5 {
+  margin-top: 50px;
+}
+.mb-5 {
+  margin-bottom: 50px;
+}
+
+.navbar {
+  background-color: #122f52;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 80px;
+  height: 80px;
+}
+
+.logo-text {
+  font-size: 35px;
+  text-shadow: black 2px 2px 2px;
+}
+
+.menu {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 25px;
+  transition: color 0.3s ease;
+  text-shadow: black 2px 2px 2px;
+}
+
+.link:hover {
+  color: #f53a29;
+}
+
+.hero {
+  background: url(img/Radiohead-menu-billede.jpg) center/cover no-repeat;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 60px 40px;
+  text-shadow: black 2px 2px 2px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 64px;
+  margin-bottom: 30px;
+}
+
+.hero-subtitle,
+.hero-description {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Jersey 10", cursive;
+}
+
+.hero-button:hover {
+  background-color: #09bee7;
+}
+
+.site-footer {
+  background-color: #122f52;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-label {
+  font-size: 26px;
+  text-shadow: black 2px 2px 2px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icons i {
+  font-size: 40px;
+  transition: transform 0.2s;
+}
+
+.social-icons a:hover i {
+  transform: scale(1.1);
+}
+
+.phone-icon {
+  color: #00bfff;
+}
+.email-icon,
+.music-icon {
+  color: #ffb700;
+}
+.insta-icon {
+  color: #ff3b30;
+}
+.fb-icon {
+  color: #28a745;
+}
+
+.page-title {
+  text-align: center;
+  color: #00bee7;
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+.album-title,
+.member-name {
+  font-size: 35px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.album-img,
+.member-img {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bear-bg {
+  background: url("img/radiohead-bear.png") no-repeat center;
+  background-size: contain;
+}
+
+.yellow {
+  color: #ffcc00;
+}
+.red {
+  color: #f53a29;
+}
+.lightblue {
+  color: #00bee7;
+}
+.orange {
+  color: #ff8c00;
+}
+.green {
+  color: #4caf50;
+}
+
+@media (max-width: 768px) {
+  .navbar-container,
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .menu {
+    margin-top: 20px;
+    gap: 20px;
+  }
+  .col-6 {
+    flex: 0 0 100%;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+}
